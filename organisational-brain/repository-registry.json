@@ -1,0 +1,94 @@
+{
+  "home": "https://github.com/mardukasoka/Atlas/blob/docs/organisational-brain-index/ORGANISATIONAL_BRAIN.md",
+  "marker": "ORGANISATIONAL_BRAIN_HOME",
+  "markerPath": "ORGANISATIONAL_BRAIN_LINK.md",
+  "priorityDefinitions": {
+    "P0": "blocking dependency",
+    "P1": "next integration candidate",
+    "P2": "research or extension",
+    "P3": "reference"
+  },
+  "priorityStatus": "provisional",
+  "repositories": [
+    {
+      "repository": "mardukasoka/Atlas",
+      "priority": "P0",
+      "intention": "INT-008",
+      "notes": "central registry",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/chess-atlas",
+      "priority": "P1",
+      "intention": "INT-005",
+      "notes": "recover public board and reference pages",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/atlas-studio",
+      "priority": "P1",
+      "intention": "INT-005",
+      "notes": "evaluate visual interface",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/lattice-reconstruction",
+      "priority": "P1",
+      "intention": "INT-006",
+      "notes": "connect knowledge views",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/lattice-ai-evolution",
+      "priority": "P1",
+      "intention": "INT-009",
+      "notes": "evaluate improvement interfaces",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/OpenResearch",
+      "priority": "P1",
+      "intention": "INT-010",
+      "notes": "bounded science swarm pilot",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/genesis-world",
+      "priority": "P2",
+      "intention": "INT-004",
+      "notes": "evaluate physics engine",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    },
+    {
+      "repository": "mardukasoka/agents",
+      "priority": "P1",
+      "intention": "INT-010",
+      "notes": "evaluate swarm orchestration",
+      "integrationStatus": "unverified",
+      "backlinkStatus": "pending"
+    }
+  ],
+  "additionalCandidates": [
+    "Trackinizer",
+    "Fractal",
+    "Sagent",
+    "Goose",
+    "RRSI",
+    "Pufferfish",
+    "MASS",
+    "Never Give Up",
+    "Letta",
+    "Graphiti",
+    "Cognee",
+    "Hermes",
+    "RCI"
+  ],
+  "policy": "Resolve exact repository identities; preserve existing agent instructions; add backlinks on review branches only; record commit and verification; reassess priorities as resources change."
+}
