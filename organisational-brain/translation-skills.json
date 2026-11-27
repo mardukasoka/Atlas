@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "repository": "mardukasoka/pandoc",
+      "capability": "markup conversion",
+      "limitation": "GPLv2+ per README",
+      "status": "readme-confirmed; runtime unverified"
+    },
+    {
+      "repository": "mardukasoka/markitdown",
+      "capability": "multiformat to Markdown",
+      "limitation": "untrusted input isolation required",
+      "status": "readme-confirmed; runtime unverified"
+    },
+    {
+      "repository": "mardukasoka/docling",
+      "capability": "structured document extraction",
+      "limitation": "MIT per README",
+      "status": "readme-confirmed; runtime unverified"
+    },
+    {
+      "repository": "mardukasoka/mammoth.js",
+      "capability": "DOCX to HTML",
+      "limitation": "layout loss expected",
+      "status": "readme-confirmed; runtime unverified"
+    },
+    {
+      "repository": "mardukasoka/convert",
+      "capability": "cross-media file conversion",
+      "limitation": "semantic fidelity not guaranteed",
+      "status": "readme-confirmed; runtime unverified"
+    },
+    {
+      "repository": "mardukasoka/transpiler",
+      "capability": "source-to-source subset translation",
+      "limitation": "JavaScript implementation; experimental Prolog; incomplete accuracy",
+      "status": "readme-confirmed; runtime unverified"
+    }
+  ],
+  "policy": "Prefer adapters; validate semantics; no untrusted execution or automatic merges."
+}
