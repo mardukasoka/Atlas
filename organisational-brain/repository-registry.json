@@ -16,7 +16,8 @@
       "intention": "INT-008",
       "notes": "central registry",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "central AGENTS.md committed-unmerged",
+      "accessStatus": "write-confirmed"
     },
     {
       "repository": "mardukasoka/chess-atlas",
@@ -24,7 +25,10 @@
       "intention": "INT-005",
       "notes": "recover public board and reference pages",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "aa0d249f1b86e946d980f0848a046ad8083aec0b",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     },
     {
       "repository": "mardukasoka/atlas-studio",
@@ -32,7 +36,10 @@
       "intention": "INT-005",
       "notes": "evaluate visual interface",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "7aa5b88d4c82cd0232be7111561986614cfa8189",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     },
     {
       "repository": "mardukasoka/lattice-reconstruction",
@@ -40,7 +47,10 @@
       "intention": "INT-006",
       "notes": "connect knowledge views",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "e4b1ff420892c089dbf49112422fe7d546861d3c",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     },
     {
       "repository": "mardukasoka/lattice-ai-evolution",
@@ -48,7 +58,10 @@
       "intention": "INT-009",
       "notes": "evaluate improvement interfaces",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "adf9af491002061e97d7e5cb4e75f06fce351ee0",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     },
     {
       "repository": "mardukasoka/OpenResearch",
@@ -56,7 +69,10 @@
       "intention": "INT-010",
       "notes": "bounded science swarm pilot",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "084ee3cccd96a274f848ff66ee02d251b68d5812",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     },
     {
       "repository": "mardukasoka/genesis-world",
@@ -64,7 +80,10 @@
       "intention": "INT-004",
       "notes": "evaluate physics engine",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "54fc4fb350b4c309b5452cf21f0de915f06cefc2",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     },
     {
       "repository": "mardukasoka/agents",
@@ -72,7 +91,10 @@
       "intention": "INT-010",
       "notes": "evaluate swarm orchestration",
       "integrationStatus": "unverified",
-      "backlinkStatus": "pending"
+      "backlinkStatus": "committed-unmerged",
+      "backlinkCommit": "84f80465ce58f1d6fed3a612b1ed16d9e671d60b",
+      "accessStatus": "write-confirmed",
+      "backlinkBranch": "docs/organisational-brain-link"
     }
   ],
   "additionalCandidates": [
