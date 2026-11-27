@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "status": "design only",
+  "priority": "P0",
+  "stages": [
+    "retrieve intention",
+    "resolve repository and permissions",
+    "design acceptance tests",
+    "implement on review branch",
+    "run tests",
+    "record evidence and commit",
+    "retrieve result in fresh session"
+  ],
+  "acceptance": [
+    "stable intention ID",
+    "commit SHA",
+    "actual test results",
+    "persistent evidence retrieval",
+    "no automatic merge"
+  ],
+  "onBlock": "classify and attempt bounded adapter or translation; record unresolved blocker",
+  "workstreams": [
+    "translation skills",
+    "execution circuit"
+  ],
+  "reporting": "milestones and material blockers; no background execution implied"
+}
