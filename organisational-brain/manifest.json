@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "status": "proposed-not-runtime-connected",
+  "home": "../ORGANISATIONAL_BRAIN.md",
+  "discovery": "../AGENTS.md",
+  "tracks": [
+    {
+      "id": "brain",
+      "intentions": [
+        "INT-005",
+        "INT-006",
+        "INT-008"
+      ],
+      "components": [
+        "Letta",
+        "Graphiti",
+        "Cognee",
+        "Atlas Studio",
+        "Lattice"
+      ],
+      "outputs": [
+        "intention graph",
+        "decision history",
+        "resource registry"
+      ]
+    },
+    {
+      "id": "improvement",
+      "intentions": [
+        "INT-009"
+      ],
+      "components": [
+        "Fractal",
+        "Sagent",
+        "Goose",
+        "Trackinizer",
+        "RRSI",
+        "Pufferfish",
+        "Never Give Up",
+        "MASS",
+        "AI Council",
+        "R1 Governor",
+        "RCI"
+      ],
+      "outputs": [
+        "experiment records",
+        "independent evaluations",
+        "reviewable improvement proposals"
+      ]
+    },
+    {
+      "id": "science",
+      "intentions": [
+        "INT-001",
+        "INT-004",
+        "INT-007",
+        "INT-010"
+      ],
+      "components": [
+        "OpenResearch",
+        "Genesis World",
+        "The Well",
+        "MapMaths.jl",
+        "Hermes",
+        "Coding Council"
+      ],
+      "outputs": [
+        "research questions",
+        "evidence records",
+        "replication reports",
+        "Atlas extension proposals"
+      ]
+    }
+  ],
+  "workflow": [
+    "retrieve intentions",
+    "inventory resources",
+    "map capabilities and dependencies",
+    "propose bounded task",
+    "independent verification",
+    "record evidence",
+    "request promotion approval",
+    "update intention graph"
+  ],
+  "extensionPolicy": "Preserve IDs and history; register new repositories and evidence; reassess priorities; no automatic merges or unbounded loops.",
+  "next": "Resolve component repository URLs and interfaces; validate one read-only end-to-end research task before enabling execution."
+}
