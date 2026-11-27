@@ -1,0 +1,606 @@
+{
+  "date": "2026-11-28",
+  "scope": "GitHub listing; write access and relevance not implied",
+  "repositories": [
+    {
+      "name": "HYG-Database",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "cogmap",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "terrorism",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Bridge",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "clever-jabber-bot",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "CleverChat-Plugin",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "ibm.github.io",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-0",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-1",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-2",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-3",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-4",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-5",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aiml-en-us-pandorabots-callmom.v1-6",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Sophia",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "papers",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "SophiaBibsonomy",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "openface",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "transpiler",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "transformers",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "CrossModalRetrieval",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "cosmic-structures-3d",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "evolution-sandbox",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "5dchess-designer",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "infinitechess.org",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "quantum-chess",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "unit",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "chess-atlas",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "galaxy_of_nuclides",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "atlas-matrix",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "5d-diplomacy-with-multiverse-time-travel",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "5d-chess-js",
+      "branch": "feature-hcuboid_mate",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "freeciv-web",
+      "branch": "develop",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "OpenCiv3",
+      "branch": "Development",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "diplomacy",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "human-history-simulator",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "open-historia",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "triplea",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "aeon",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Fairy-Stockfish",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "fairy-stockfish.wasm",
+      "branch": "nnue",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Konane",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Konane-Game",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Alquerque",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Latrunculi-Game",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Patolli",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "senet",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Chanda_kaudi_game",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Ludii",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "webllm",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Atoms",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "gods-eye-view",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "llm-council",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "isomorphic-git",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "lightning-fs",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "oh-my-pi",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "OpenFrontIO",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Aria",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Allegro",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "advanced-context-engineering-for-coding-agents",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "micrograd",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "nanochat",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "llm.c",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "nanoGPT",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "llama2.c",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "minGPT",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "makemore",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "autoresearch",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "rendergit",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "minbpe",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "build-nanogpt",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "LLM101n",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "nn-zero-to-hero",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "litellm",
+      "branch": "litellm_internal_staging",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "transformer-vm",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "PhysBench",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Large-Reward-Models",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Psi0",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "royal-game-of-ur",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "project-nomad",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "Anyone_trajectory_design",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "skyengine",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "d3-celestial",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "web",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "jsorrery",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "solarmap",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "stellarium-web-engine",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "sim",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "uranometria",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "galaxy_sim",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "galaxy-sim",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "laniakea",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "cosmodata",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "py_cosmograph",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "synthetic_galaxies",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "starBliss",
+      "branch": "main",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "muxViz",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "NetHypGeom",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    },
+    {
+      "name": "rreusser.github.io",
+      "branch": "master",
+      "reviewStatus": "pending classification",
+      "implementationStatus": "unverified"
+    }
+  ]
+}
